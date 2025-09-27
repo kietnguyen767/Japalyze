@@ -4,7 +4,7 @@ import re
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 
-API_KEY = os.getenv("GOOGLE_API_KEY", "AIzaSyAEoZG39Kg7atbvAkUiIFNp3g4tgk7mwpc")
+API_KEY = os.getenv("GOOGLE_API_KEY", "YOUR_API")
 
 # Khởi tạo LLM
 llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0, api_key=API_KEY)
